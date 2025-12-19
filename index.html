@@ -1,23 +1,32 @@
 <!DOCTYPE html>
 <!-- saved from url=(0053)file:///C:/Users/HUY/Downloads/index%20(5).html#intro -->
-<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
+<html lang="vi">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UTE Game Store - Chợ Ứng Dụng</title>
-    <link href="./UTE Game Store - Chợ Ứng Dụng_files/css2" rel="stylesheet">
-    <link rel="stylesheet" href="./UTE Game Store - Chợ Ứng Dụng_files/all.min.css">
+    <title>C&M Store</title>
+    <link rel="icon" type="image/x-icon" href="images/logo_store.svg   ">
+    <link href="gameStore/css2" rel="stylesheet">
+    <link rel="stylesheet" href="gameStore/all.min.css">
     <script src="https://kit.fontawesome.com/50ebca2ede.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@700&family=Dancing+Script:wght@400..700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Varela+Round&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
 </head> 
+
 <body>
 
     <header>
         <div class="container">
             <nav>
-                <div class="logo">GameStore<span>.VN</span></div>
+                <div class="logo">C&MSTORE<span>.VN</span></div>
                 <div class="nav-links">
                     <a href="#intro">Giới thiệu</a>
-                    <a href="#games">Kho Game</a>
+                    <a href="#games ">Kho Game</a>
                     <a href="#guide">Hướng dẫn</a>
                     <a href="#upload" class="btn-upload-nav">Đăng Game</a>
                 </div>
@@ -65,12 +74,15 @@
             <h2 class="section-title">Game Nổi Bật</h2>
             <div class="search-container">
                 <input type="text" id="searchInput" onkeyup="searchGame()" placeholder="🔍 Nhập tên game bạn muốn tìm...">
+                <p id="noResultMsg" style="display: none; color: red; text-align: center; font-weight: bold; margin-top: 20px;">
+                    Không tìm thấy game nào!
+                </p>
             </div>
 
             <div class="game-grid">
                 <div class="game-card" style="display: flex;">
                     <div class="card-header">
-                        <img src="./UTE Game Store - Chợ Ứng Dụng_files/FFF" class="game-img" alt="Liên Quân">
+                        <img src="images/lienquan.jpg" class="game-img img-fluid" alt="Liên Quân">
                         <button class="btn-favorite" onclick="toggleLike(this)"><i class="fas fa-heart"></i></button>
                     </div>
                     <div class="game-content">
@@ -83,13 +95,13 @@
                         <p class="game-desc">Game MOBA eSports 5v5 phổ biến nhất trên di động. Sát cánh cùng đồng đội, phá hủy nhà chính đối phương.</p>
                         <div class="game-actions">
                             <a href="https://play.google.com/store/apps/details?id=com.garena.game.kgvn" target="_blank" class="btn btn-download">Tải về</a>
-                            <a href="https://www.youtube.com/watch?v=QA6A8Q3vQhE" target="_blank" class="btn btn-demo">Video</a>
+                            <a href="https://www.youtube.com/watch?v=M2Jt7k2HIbg" target="_blank" class="btn btn-demo">Video</a>
                         </div>
                     </div>
                 </div>
                  <div class="game-card" style="display: flex;">
                     <div class="card-header">
-                        <img src="./UTE Game Store - Chợ Ứng Dụng_files/FFF(1)" class="game-img" alt="PUBG">
+                        <img src="images/pubg-4k.jpg" class="game-img" alt="PUBG">
                         <button class="btn-favorite" onclick="toggleLike(this)"><i class="fas fa-heart"></i></button>
                     </div>
                     <div class="game-content">
@@ -102,13 +114,13 @@
                         <p class="game-desc">Trải nghiệm bắn súng sinh tồn chuẩn Battle Royale. Nhảy dù xuống hòn đảo rộng lớn và trở thành người sống sót cuối cùng.</p>
                         <div class="game-actions">
                             <a href="https://play.google.com/store/apps/details?id=com.vng.pubgmobile" target="_blank" class="btn btn-download">Tải về</a>
-                            <a href="https://www.youtube.com/watch?v=uCD6vO0-u88" target="_blank" class="btn btn-demo">Video</a>
+                            <a href="https://www.youtube.com/watch?v=eQQVz_udQn4" target="_blank" class="btn btn-demo">Video</a>
                         </div>
                     </div>
                 </div>
                  <div class="game-card" style="display: flex;">
                     <div class="card-header">
-                        <img src="./UTE Game Store - Chợ Ứng Dụng_files/FFF(2)" class="game-img" alt="Genshin">
+                        <img src="images/genshin.jpg" class="game-img" alt="Genshin">
                         <button class="btn-favorite" onclick="toggleLike(this)"><i class="fas fa-heart"></i></button>
                     </div>
                     <div class="game-content">
@@ -121,13 +133,13 @@
                         <p class="game-desc">Game nhập vai hành động thế giới mở với đồ họa Anime tuyệt đẹp. Khám phá lục địa Teyvat và các nguyên tố bí ẩn.</p>
                         <div class="game-actions">
                             <a href="https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact" target="_blank" class="btn btn-download">Tải về</a>
-                            <a href="https://www.youtube.com/watch?v=HLUY1nICQRY" target="_blank" class="btn btn-demo">Video</a>
+                            <a href="https://www.youtube.com/watch?v=zcsEmvzqRsA" target="_blank" class="btn btn-demo">Video</a>
                         </div>
                     </div>
                 </div>
                 <div class="game-card" style="display: flex;">
                     <div class="card-header">
-                        <img src="./UTE Game Store - Chợ Ứng Dụng_files/FFF(3)" class="game-img" alt="Play Together">
+                        <img src="images/playtogether.jpg" class="game-img" alt="Play Together">
                         <button class="btn-favorite" onclick="toggleLike(this)"><i class="fas fa-heart"></i></button>
                     </div>
                     <div class="game-content">
@@ -140,13 +152,13 @@
                         <p class="game-desc">Vũ trụ ảo vui nhộn nơi bạn có thể gặp gỡ bạn bè. Tham gia các mini-game, đi học, câu cá và tổ chức tiệc tùng.</p>
                         <div class="game-actions">
                             <a href="https://play.google.com/store/apps/details?id=com.haegin.playtogether" target="_blank" class="btn btn-download">Tải về</a>
-                            <a href="https://www.youtube.com/watch?v=GjYpGj_Q6QY" target="_blank" class="btn btn-demo">Video</a>
+                            <a href="https://www.youtube.com/watch?v=Epild9oQ9yU" target="_blank" class="btn btn-demo">Video</a>
                         </div>
                     </div>
                 </div>
                  <div class="game-card" style="display: flex;">
                     <div class="card-header">
-                        <img src="./UTE Game Store - Chợ Ứng Dụng_files/FFF(4)" class="game-img" alt="Candy">
+                        <img src="images/candy.jpg" class="game-img" alt="Candy">
                         <button class="btn-favorite" onclick="toggleLike(this)"><i class="fas fa-heart"></i></button>
                     </div>
                     <div class="game-content">
@@ -159,10 +171,32 @@
                         <p class="game-desc">Trò chơi giải đố xếp kẹo ngọt ngào huyền thoại. Di chuyển và kết hợp các viên kẹo để vượt qua hàng ngàn cấp độ.</p>
                         <div class="game-actions">
                             <a href="https://play.google.com/store/apps/details?id=com.king.candycrushsaga" target="_blank" class="btn btn-download">Tải về</a>
-                            <a href="https://www.youtube.com/watch?v=1qO8j7VlhY0" target="_blank" class="btn btn-demo">Video</a>
+                            <a href="https://www.youtube.com/watch?v=1mL1iaB7NcE" target="_blank" class="btn btn-demo">Video</a>
                         </div>
                     </div>
                 </div>
+
+                 <div class="game-card" style="display: flex;">
+                    <div class="card-header">
+                        <img src="./UTE Game Store - Chợ Ứng Dụng_files/FFF(4)" class="game-img" alt="EXAM HELL">
+                        <button class="btn-favorite" onclick="toggleLike(this)"><i class="fas fa-heart"></i></button>
+                    </div>
+                    <div class="game-content">
+                        <h3 class="game-title">EXAM HELL</h3>
+                        <span class="game-author">Phát triển bởi: <strong>C&M GROUP</strong></span>
+                        <div class="rating-box" onclick="rateGame()">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <span class="review-count">(100M+ đánh giá)</span>
+                        </div>
+                        <p class="game-desc">Trò chơi mô phỏng sự khắc nghiệt và khó khăn của kỳ thi THPT QG của học sinh Việt Nam</p>
+                        <div class="game-actions">
+                            <a href="https://play.google.com/store/apps/details?id=com.king.candycrushsaga" target="_blank" class="btn btn-download">Tải về</a>
+                            <a href="https://www.youtube.com/watch?v=YVra1yH3AtM&list=PPSV" target="_blank" class="btn btn-demo">Video</a>
+                        </div>
+                    </div>
+                </div>
+                
+
             </div>
         </div>
     </section>
@@ -190,61 +224,67 @@
         </div>
     </section>
 
-    <section id="upload">
+    <section id = "upload">
+
         <div class="container">
             <div class="upload-header">
                 <h2>Gửi Game Của Bạn</h2>
                 <p>Dành cho nhà phát triển muốn chia sẻ sản phẩm.</p>
             </div>
-            
             <div class="upload-card">
-                <form id="gameUploadForm">
-                    
+                <form id="gameUploadForm" action="https://api.web3forms.com/submit" enctype="multipart/form-data" method="POST">
+                    <input type="hidden" name="access_key" value="1991474a-a61a-490f-bcdc-09bc37a24427">
+                    <input type="hidden" name="subject" value="Yêu cầu đăng game mới từ Website">
+
                     <div class="form-group">
                         <label>Tên Nhà Phát Triển / Studio (*)</label>
-                        <input type="text" id="devName" placeholder="Nhập tên của bạn" required="">
+                        <input type="text" name="name" id="devName" placeholder="Nhập tên của bạn" required="">
                     </div>
 
                     <div class="form-group">
                         <label>Email Liên Hệ (*)</label>
-                        <input type="email" placeholder="email@example.com" required="">
+                        <input type="email" name="email" placeholder="email@example.com" required="">
                     </div>
 
                     <div class="form-group">
                         <label>Tên Trò Chơi (*)</label>
-                        <input type="text" id="gameName" placeholder="Ví dụ: Super Mario Clone" required="">
+                        <input type="text" name="game_title" id="gameName" placeholder="Ví dụ: Super Mario Clone" required="">
                     </div>
 
                     <div class="form-group">
                         <label>Thể Loại</label>
-                        <select>
-                            <option>Hành động</option>
-                            <option>Chiến thuật</option>
-                            <option>Nhập vai (RPG)</option>
-                            <option>Giải đố</option>
-                            <option>Mô phỏng</option>
-                            <option>Khác</option>
+                        <select name="genre">
+                            <option value="Hành động">Hành động</option>
+                            <option value="Chiến thuật">Chiến thuật</option>
+                            <option value="Nhập vai (RPG)">Nhập vai (RPG)</option>
+                            <option value="Giải đố">Giải đố</option>
+                            <option value="Mô phỏng">Mô phỏng</option>
+                            <option value="Khác">Khác</option>
                         </select>
                     </div>
 
                     <div class="form-group">
                         <label>Link Tải Game (Google Drive / APK) (*)</label>
-                        <input type="url" placeholder="https://..." required="">
+                        <input type="url" name = "download_link" placeholder="https://..." required="">
                     </div>
 
                     <div class="form-group">
                         <label>Link Video Demo (YouTube)</label>
-                        <input type="url" placeholder="https://youtube.com/...">
+                        <input type="url" name = "video_demo" placeholder="https://youtube.com/..." required>
+                    </div>
+
+                    
+                    <div class="form-group">
+                        <label>Mô tả ngắn</label>
+                        <textarea rows="4" name="message" placeholder="Giới thiệu cốt truyện, cách chơi..." required></textarea>
                     </div>
 
                     <div class="form-group">
-                        <label>Mô tả ngắn</label>
-                        <textarea rows="4" placeholder="Giới thiệu cốt truyện, cách chơi..."></textarea>
-                    </div>
-                    
-                    <div class="form-group">
                         <label>Hình Ảnh Minh Họa</label>
-                        <input type="file" accept="image/*">
+                        <input type="url" name="image_link" placeholder="Dán link ảnh (Google Drive)" required>
+                        <small style="color: #888; display: block; margin-top: 5px;">
+                        * Vui lòng upload ảnh lên folder Google Drive và dán link vào đây.
+                        </small>
                     </div>
 
                     <button type="submit" class="btn-submit-form">
@@ -253,12 +293,32 @@
                 </form>
             </div>
         </div>
+
     </section>
 
-    <footer>
+    <footer class="text-center bg-dark py-3 mt-auto">
         <div class="container">
-            <p>© 2025 UTE Game Store.</p>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3 class="mt-4"> 
+                        <i class="fa-solid fa-dungeon "></i> NHÓM <span style="color: var(--accent-color);">C&M</span> 
+                    </h3>
+                    <p class="text-secondary">Dự án Nhập Môn Công Nghệ Thông Tin<br>
+                Trường đại học Khoa Học Tự Nhiên <br> ĐHQG TP. Hồ Chí Minh</p>
+
+                </div>
+                <div class="col-md-6 d-flex flex-column align-items-center">
+                    <h3 class="mt-4">  <span style="color: var(--accent-color);">CONTACT </span> US </h3>
+                    <a href="https://web.facebook.com/quanguy1107" target="_blank" class="text-light"><i class="fa-brands fa-facebook fa-xl"></i></a>
+                    <a href="https://www.instagram.com/huytq1107/" target="_blank" class="text-light mt-3" ><i class="fa-brands fa-instagram fa-xl"></i></a>
+
+                </div>
+            </div>
+            
+            <p style="color: #b2bec3;"> &copy; 2025 C&M. All rights reserved.</p>
+            <p style="color: #b2bec3;">Powerd by <span style="color: var(--accent-color);"> Bootstrap </span> </p>
         </div>
+      
     </footer>
 
     <script>
@@ -266,25 +326,72 @@
         function searchGame() {
             let input = document.getElementById('searchInput').value.toLowerCase();
             let cards = document.getElementsByClassName('game-card');
+            let noResult = document.getElementById('noResultMsg');
+
+            let hasResult = false;
+
             for (let i = 0; i < cards.length; i++) {
                 let title = cards[i].querySelector('.game-title').innerText.toLowerCase();
-                if (title.includes(input)) cards[i].style.display = "flex";
-                else cards[i].style.display = "none";
+                if (title.includes(input)){ 
+                    cards[i].style.display = "flex";
+                    hasResult = true;
+                }
+                else{
+                    cards[i].style.display = "none";
+                    console.log("Không tìm thấy game!");
+                }
             }
+
+            if (hasResult){
+                noResult.style.display = "none";
+            }
+            else noResult.style.display = "block";
         }
 
         // 2. FORM UPLOAD
-        document.getElementById('gameUploadForm').addEventListener('submit', function(e) {
+        const form = document.getElementById('gameUploadForm');
+
+        form.addEventListener('submit', function(e){
             e.preventDefault();
-            var gameName = document.getElementById('gameName').value;
-            alert("✅ YÊU CẦU ĐÃ GỬI!\nGame '" + gameName + "' đang chờ admin duyệt.");
-            this.reset();
+
+            const formdata = new FormData(form);
+            const submitButton = form.querySelector('button[type = "submit"]');
+
+            const originalButton = submitButton.innerHTML;
+            submitButton.innerHTML = 'Đang gửi, vui lòng chờ...';
+            submitButton.disabled = true;
+
+            fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formdata
+            })
+
+            .then(async (respone) => {
+                if( respone.status === 200){
+                    alert("Gửi game thành công! Vui lòng chờ phê duyệt.");
+                    form.reset();
+                }
+                else{
+                    console.log(respone);
+                    alert("Có lỗi xảy ra, vui lòng thử lại.");
+                }
+            } )
+            .finally(()=> {
+                submitButton.innerHTML = originalButton;
+                submitButton.disabled = false;
+            });
+
         });
+
 
         // 3. LIKE & RATE
         function toggleLike(btn) { btn.classList.toggle('liked'); }
         function rateGame() { alert("Cảm ơn đánh giá của bạn!"); }
+        
+
+
     </script>
 
 
-</body></html>
+</body>
+</html>
