@@ -1,0 +1,179 @@
+/* --- 1. CẤU HÌNH CSS CƠ BẢN --- */
+:root {
+    --primary-color: #0984e3;
+    --accent-color: #00b894;
+    --heart-color: #e17055;
+    --star-color: #f1c40f;
+    --dark-bg: #2d3436;
+    --text-color: #333;
+    --white: #ffffff;
+    --input-border: #dfe6e9;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f6fa;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+a { text-decoration: none; }
+ul { list-style: none; }
+
+/* --- HEADER & NAV --- */
+header {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky; top: 0; z-index: 1000;
+}
+nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+.logo { font-size: 1.8rem; font-weight: 800; color: var(--primary-color); }
+.logo span { color: var(--accent-color); }
+.nav-links a { color: var(--dark-bg); margin-left: 20px; font-weight: 600; transition: 0.3s; }
+.nav-links a:hover { color: var(--primary-color); }
+.btn-upload-nav { background: var(--primary-color); color: white !important; padding: 8px 15px; border-radius: 5px; }
+
+/* --- INTRO SECTION --- */
+#intro {
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    color: var(--white);
+    padding: 60px 0;
+    margin-bottom: 20px;
+}
+.intro-header { text-align: center; margin-bottom: 40px; }
+.intro-header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+.intro-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.intro-box { background: rgba(255, 255, 255, 0.1); padding: 20px; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.2); }
+.intro-box h3 { border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; margin-bottom: 10px; font-size: 1.2rem; }
+.intro-box li { margin-bottom: 5px; }
+
+/* --- GAME LIST SECTION --- */
+#games { padding: 40px 0; }
+.section-title { text-align: center; font-size: 2rem; color: var(--dark-bg); margin-bottom: 20px; }
+
+/* Thanh tìm kiếm */
+.search-container { text-align: center; margin-bottom: 40px; }
+#searchInput {
+    width: 500px; max-width: 90%; padding: 12px 20px;
+    border: 2px solid #dfe6e9; border-radius: 30px;
+    font-size: 1rem; outline: none; transition: 0.3s;
+}
+#searchInput:focus { border-color: var(--primary-color); box-shadow: 0 0 10px rgba(9, 132, 227, 0.2); }
+
+.game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+
+.game-card {
+    background: var(--white); border-radius: 12px; overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s;
+    display: flex; flex-direction: column; position: relative;
+}
+.game-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+
+.card-header { position: relative; }
+.game-img { width: 100%; height: 200px; object-fit: cover; display: block; }
+
+.btn-favorite {
+    position: absolute; top: 10px; right: 10px;
+    background: rgba(255, 255, 255, 0.9); border: none;
+    width: 35px; height: 35px; border-radius: 50%;
+    cursor: pointer; font-size: 1.2rem; color: #b2bec3;
+    transition: 0.3s; display: flex; justify-content: center; align-items: center;
+}
+.btn-favorite:hover { transform: scale(1.1); }
+.btn-favorite.liked { color: var(--heart-color); }
+
+.game-content { padding: 15px; flex-grow: 1; display: flex; flex-direction: column; }
+.game-title { font-size: 1.3rem; font-weight: bold; margin-bottom: 5px; color: var(--dark-bg); }
+.game-author { font-size: 0.85rem; color: #636e72; margin-bottom: 8px; font-style: italic; border-bottom: 1px dashed #eee; padding-bottom: 8px; display: block; }
+
+.rating-box { display: flex; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+.stars { color: var(--star-color); margin-right: 8px; cursor: pointer; }
+.review-count { color: #b2bec3; font-size: 0.8rem; }
+.game-desc { font-size: 0.95rem; color: #555; margin-bottom: 20px; flex-grow: 1; line-height: 1.5; text-align: justify; }
+
+.game-actions { display: flex; gap: 10px; margin-top: auto; }
+.btn { flex: 1; text-align: center; padding: 10px; border-radius: 6px; font-weight: bold; font-size: 0.9rem; color: white; transition: 0.2s; }
+.btn-download { background-color: var(--accent-color); }
+.btn-download:hover { background-color: #00a884; }
+.btn-demo { background-color: #e17055; }
+.btn-demo:hover { background-color: #d63031; }
+
+/* --- GUIDE SECTION --- */
+#guide { background-color: var(--white); padding: 50px 0; }
+.steps-container { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 20px; }
+.step-box { background: #f1f2f6; padding: 20px; border-radius: 10px; width: 220px; text-align: center; }
+.step-icon { font-size: 2rem; color: var(--primary-color); margin-bottom: 10px; }
+
+/* --- UPLOAD SECTION (ĐÃ CHỈNH SỬA THEO ẢNH MẪU) --- */
+#upload { 
+    padding: 60px 0; 
+    background-color: #f5f6fa; /* Nền xám nhạt */
+}
+
+.upload-header {
+    text-align: center; margin-bottom: 30px;
+}
+.upload-header h2 { font-size: 2rem; color: var(--dark-bg); margin-bottom: 5px; }
+.upload-header p { color: #636e72; font-size: 1rem; }
+
+/* Card form màu trắng giống ảnh */
+.upload-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 8px; /* Bo góc nhẹ */
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Đổ bóng */
+}
+
+.form-group { margin-bottom: 20px; }
+
+/* Label đậm */
+.form-group label { 
+    display: block; 
+    font-weight: 700; 
+    margin-bottom: 8px; 
+    color: #2d3436; 
+    font-size: 0.95rem;
+}
+
+/* Input giống ảnh */
+.form-group input, 
+.form-group select, 
+.form-group textarea { 
+    width: 100%; 
+    padding: 10px 12px; 
+    border: 1px solid #ced6e0; 
+    border-radius: 4px; /* Bo góc nhẹ cho input */
+    font-size: 0.95rem;
+    color: #333;
+    background-color: #fff;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* Nút Submit màu xanh giống ảnh */
+.btn-submit-form { 
+    width: 100%; 
+    background-color: #0984e3; /* Màu xanh đậm */
+    color: white; 
+    padding: 12px; 
+    border: none; 
+    border-radius: 4px; 
+    font-weight: 700; 
+    font-size: 1rem; 
+    cursor: pointer; 
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-submit-form:hover { background-color: #0769b5; }
+
+footer { background-color: var(--dark-bg); color: #b2bec3; text-align: center; padding: 20px 0; }
